@@ -307,7 +307,7 @@ static void burnengine_sampleAdaptive(double exhaustControlF,
 }
 
 // Verify this limit against the boiler manufacturer's approved high limit.
-static const int TANK_HARD_LIMIT_F = 190;
+static const int TANK_HARD_LIMIT_F = 200;
 static const unsigned long EXHAUST_FAULT_CONFIRM_MS = 60000UL;
 static const unsigned long TANK_FAULT_CONFIRM_MS = 60000UL;
 static unsigned long exhaustFaultSinceMs = 0;
